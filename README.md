@@ -1,4 +1,4 @@
-# EMM - Health Management Mobile App
+# EMM - Health Management App
 
 A React Native health companion app that centralizes medical records, medications, and appointments — built in 6 weeks for iOS
 
