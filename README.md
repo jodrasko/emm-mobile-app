@@ -36,7 +36,7 @@ If any issues or problems arise contact the author in the link below
 
 ## Authors
 
-[Jovana D](https://github.com/jodrasko)
+[Jovana Draskovic](https://github.com/jodrasko)
 
 ## Version History
 
