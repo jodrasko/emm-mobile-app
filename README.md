@@ -1,4 +1,4 @@
-# EMM - Health Management App
+# EMM - Health Management Mobile App
 
 A React Native health companion app that centralizes medical records, medications, and appointments — built in 6 weeks for iOS
 
@@ -16,6 +16,10 @@ SERVER:
 - Node.js
 - AsyncStorage
 
+## Screenshots
+
+<img width="867" height="493" alt="emm-mobileapp-prototypes" src="https://github.com/user-attachments/assets/2d098736-4fce-464d-bff6-45332209d98d" />
+
 ## Getting Started
 
 ### Compatibility
@@ -32,8 +36,7 @@ If any issues or problems arise contact the author in the link below
 
 ## Authors
 
-Jovana Draskovic  
-[@jodrasko](https://github.com/jodrasko)
+[Jovana D](https://github.com/jodrasko)
 
 ## Version History
 
