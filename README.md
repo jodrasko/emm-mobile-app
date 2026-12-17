@@ -28,7 +28,7 @@ Requires iOS 15.1 or later.
 
 ### Installing
 
-This application is in active development. A working demo is available upon request
+This application is in active development. A working demo is available upon request.
 
 ## Help
 
@@ -43,7 +43,7 @@ If any issues or problems arise contact the author in the link below
 * 2.1.0
     * Current Release
     
-* 1.0
+* 1.0.0
     * Initial Release
 
 ## Disclaimer
